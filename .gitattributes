@@ -1,0 +1,8 @@
+* text=auto
+*.md text eol=lf
+*.ino text eol=lf
+*.docx binary
+*.pptx binary
+*.jpg binary
+*.png binary
+*.mp4 binary
